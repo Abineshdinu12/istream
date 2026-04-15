@@ -33,7 +33,7 @@ const Navbar: React.FC = () => {
 
   const handleLogout = () => {
     dispatch(logout());
-    navigate('/login');
+    navigate('/');
   };
 
   const sidebarWidth = sidebarOpen && !isMobile ? DRAWER_WIDTH : DRAWER_COLLAPSED;
