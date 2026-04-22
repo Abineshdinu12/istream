@@ -105,11 +105,11 @@ const LoginPage: React.FC = () => {
           </Box>
 
           <Typography variant="h3" sx={{ fontWeight: 800, color: 'white', mb: 2, letterSpacing: '-0.5px', lineHeight: 1.2 }}>
-            iStreams<br />Documentation
+            iStreams<br />ERP Solutions
           </Typography>
 
           <Typography sx={{ color: 'rgba(255,255,255,0.65)', fontSize: '1rem', lineHeight: 1.7, mb: 5 }}>
-            Your complete enterprise documentation and employee management platform. Streamline operations with intelligent workflows.
+            Your complete enterprise ERP Solutions and employee management platform. Streamline operations with intelligent workflows.
           </Typography>
 
           {['Employee Management', 'Payroll Processing', 'HR Analytics'].map((feat) => (
@@ -129,7 +129,7 @@ const LoginPage: React.FC = () => {
             <Box sx={{ width: 40, height: 40, borderRadius: '12px', background: 'linear-gradient(135deg, #6C63FF, #8E7CFF)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
               <Typography sx={{ fontWeight: 800, color: 'white', fontSize: '0.9rem' }}>iS</Typography>
             </Box>
-            <Typography sx={{ fontWeight: 700, fontSize: '1.1rem', color: '#2D2D2D' }}>iStreams Documentation</Typography>
+            <Typography sx={{ fontWeight: 700, fontSize: '1.1rem', color: '#2D2D2D' }}>iStreams ERP Solutions</Typography>
           </Box>
 
           <Typography variant="h5" sx={{ fontWeight: 800, color: '#2D2D2D', mb: 0.5 }}>Welcome back 👋</Typography>

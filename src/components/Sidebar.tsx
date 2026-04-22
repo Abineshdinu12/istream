@@ -126,7 +126,7 @@ const Sidebar: React.FC = () => {
               iStreams
             </Typography>
             <Typography noWrap sx={{ fontSize: '0.65rem', color: 'rgba(255,255,255,0.5)' }}>
-              Documentation
+              ERP Solutions
             </Typography>
           </Box>
         )}
